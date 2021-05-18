@@ -1,0 +1,1 @@
+* Bildgrößen: Zoff legt Größe selbst fest durch design prog
